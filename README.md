@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on a app (more on that later)
 - 🏫 Computer Science Student
-- 📫 Reach out to me on Discord: dementedorange
+- 📫 Reach out to me on Discord: daddyorange
 <!--
 **dementedorange/dementedorange** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
