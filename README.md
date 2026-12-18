@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="Abhijith Sreejith, software engineer building AI agents and full-stack products" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img src="./assets/header-light.svg" alt="Abhijith Sreejith. Software engineer. I build AI agents and the full-stack products around them." width="100%" />
+</picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhijithsreejith"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
