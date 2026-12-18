@@ -32,9 +32,12 @@ A Discord bot that remembers people. Per-user vector memory in ChromaDB, replies
 
 ### Lately
 
-- **[brunswickmill.com](https://brunswickmill.com)**: a property launch site and the sales portal behind it. Enquiries land in the portal on their own, and the team follows every lead through to a sale. <sub>React · TypeScript · Vite · PocketBase</sub>
-- **[maahglobal.com](https://maahglobal.com)**: site for a UK building-products supplier. <sub>Next.js · Tailwind · Framer Motion</sub>
-- **An internal operations platform** *(private)*: staff, assets, attendance and sales in one place, with an agent on top that answers questions through 30 read-only tools. <sub>Next.js · Express · Prisma · PostgreSQL · Claude API</sub>
+- **[brunswickmill.com](https://brunswickmill.com)**: a property launch site and the sales portal behind it. Enquiries land in the portal on their own, and the team follows every lead through to a sale.<br/>
+  `React` `TypeScript` `Vite` `PocketBase`
+- **[maahglobal.com](https://maahglobal.com)**: site for a UK building-products supplier.<br/>
+  `Next.js` `Tailwind` `Framer Motion`
+- **An internal operations platform** *(private)*: staff, assets, attendance and sales in one place, with an agent on top that answers questions through 30 read-only tools.<br/>
+  `Next.js` `Express` `Prisma` `PostgreSQL` `Claude API`
 
 ### Stack
 
