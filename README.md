@@ -32,6 +32,14 @@ A Discord bot that remembers people. Per-user vector memory in ChromaDB, replies
 </tr>
 </table>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tally-demo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tally-demo-light.svg" />
+  <img src="./assets/tally-demo-light.svg" alt="A tally tool definition next to a chat session. The second question asks about a branch the user can't see, so the branch argument is dropped." width="100%" />
+</picture>
+
+<sub>tally answering two questions as a manager. The second asks about a branch outside his company, so the server drops that argument before the tool runs.</sub>
+
 ### Lately
 
 - **[brunswickmill.com](https://brunswickmill.com)**: a property launch site and the sales portal behind it. Enquiries land in the portal on their own, and the team follows every lead through to a sale.<br/>
