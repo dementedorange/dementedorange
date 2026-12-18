@@ -92,8 +92,7 @@ Per-user vector memory · mood-aware replies · chat, vision and fast-model rout
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=dementedorange&count_private=true&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-<img height="165" src="https://streak-stats.demolab.com?user=dementedorange&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d&currStreakNum=c9d1d9&sideNums=c9d1d9" />
+<img height="170" src="https://streak-stats.demolab.com?user=dementedorange&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d&currStreakNum=c9d1d9&sideNums=c9d1d9" />
 
 </div>
 
