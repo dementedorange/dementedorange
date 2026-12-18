@@ -9,7 +9,7 @@
   <a href="mailto:abhijithsreejith05@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-I build AI agents and the full-stack products around them. Most of what I write runs inside companies, so the code stays private. These are the parts I can share.
+Most of what I write runs inside companies, so the code stays private. These are the parts I can share.
 
 ### Things you can run
 
