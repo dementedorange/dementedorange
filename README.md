@@ -23,7 +23,7 @@ Most of what I write runs inside companies, so the code stays private. These are
 
 **[Haji Gallery](https://demo.hajigallery.com)** &nbsp;<sub>in progress, demo is live</sub>
 
-A new website for a tile, bathroom and kitchen company that has been trading in Bahrain since 1975. You scroll from one tile at life size out to a finished wall, then across a map of the hotels and buildings they supplied. Pick a floor and a wall and [see them in a room](https://demo.hajigallery.com/visualiser/), laid at their real size with the joint and grout you choose, then send that exact look to the showroom on WhatsApp. Many of the Hansgrohe taps and showers open in 3D, and a phone with AR can place most of those in your own room at real size.
+A new website for a tile, bathroom and kitchen company that has been trading in Bahrain since 1975. You scroll from one tile at life size out to a finished wall, then across a map of the hotels and buildings they supplied. Pick a floor and a wall and [see them in a room](https://demo.hajigallery.com/visualiser/), laid at their real size with the joint and grout you choose, then send that exact look to the showroom on WhatsApp. Many of the Hansgrohe taps and showers open in 3D, and on a phone that supports augmented reality (AR) you can place most of those in your own room at real size.
 
 `Astro` `TypeScript` `WebGL2` `WebXR` `Playwright` &nbsp;·&nbsp; <sub>Code is private. Still to come: launch on the main domain.</sub>
 
