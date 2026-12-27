@@ -11,6 +11,22 @@
 
 Most of what I write runs inside companies, so the code stays private. These are the parts I can share.
 
+### Building now
+
+<a href="https://demo.hajigallery.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/haji-gallery-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/haji-gallery-light.svg" />
+  <img src="./assets/haji-gallery-light.svg" alt="One tile, a whole wall. A single 90 by 30 cm tile shrinks into its place in a wall of 27, drawn to scale beside a door." width="100%" />
+</picture>
+</a>
+
+**[Haji Gallery](https://demo.hajigallery.com)** &nbsp;<sub>in progress, demo is live</sub>
+
+A new website for a tile, bathroom and kitchen company that has been trading in Bahrain since 1975. You scroll from one tile at life size out to a finished wall, then across a map of the hotels and buildings they supplied. Pick a floor and a wall and [see them in a room](https://demo.hajigallery.com/visualiser/), laid at their real size with the joint and grout you choose, then send that exact look to the showroom on WhatsApp. Many of the Hansgrohe taps and showers open in 3D, and a phone with AR can place most of those in your own room at real size.
+
+`Astro` `TypeScript` `WebGL2` `WebXR` `Playwright` &nbsp;·&nbsp; <sub>Code is private. Still to come: launch on the main domain.</sub>
+
 ### Things you can run
 
 <table>
